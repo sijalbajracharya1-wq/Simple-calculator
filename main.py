@@ -13,3 +13,5 @@ elif(operator == "/"):
         print("You cannot divide by 0")
     else:
         print(a/b)
+else:
+    print("Invalid operator")
